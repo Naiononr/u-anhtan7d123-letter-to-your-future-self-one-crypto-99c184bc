@@ -5,7 +5,7 @@ Entry for the make.fun competition
 
 ## What it does
 
-`main.py` writes a single short letter (422 characters) to
+`main.py` writes a single short letter (473 characters) to
 `/output/entry.txt`. The letter is addressed to the writer's future self
 and tells one specific, true-feeling moment: at 3:12 a.m. in November the
 writer sent a month's pay to a crypto address copied one character wrong,
